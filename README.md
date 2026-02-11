@@ -26,8 +26,7 @@ The output is compared with the original Python execution to ensure correctness.
 
 ---
 <img width="1919" height="879" alt="Image" src="https://github.com/user-attachments/assets/f5d55b31-7725-4cdc-9240-7d4b718bec58" />
-<img width="1910" height="888" alt="Image" src="https://github.com/user-attachments/assets/c7e10cc9-bf52-4d97-ac52-30c56b97e03a" />
-
+<img width="1919" height="875" alt="Image" src="https://github.com/user-attachments/assets/f309063a-4fe1-42cd-8695-3812379ea007" />
 ---
 
 ## Installation
